@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsDock: string
 {
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:a-arrow-down */
+    case AArrowDown = 'withicons-dock:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:a-arrow-up */
+    case AArrowUp = 'withicons-dock:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:a-large-small */
     case ALargeSmall = 'withicons-dock:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:abacus */
+    case Abacus = 'withicons-dock:abacus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:accessibility */
     case Accessibility = 'withicons-dock:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:alarm-clock-off */
     case AlarmClockOff = 'withicons-dock:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-dock:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:alert-circle */
     case AlertCircle = 'withicons-dock:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:angry */
     case Angry = 'withicons-dock:angry';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ant */
+    case Ant = 'withicons-dock:ant';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:aperture */
     case Aperture = 'withicons-dock:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:armchair */
     case Armchair = 'withicons-dock:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-big-down */
+    case ArrowBigDown = 'withicons-dock:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-big-left */
+    case ArrowBigLeft = 'withicons-dock:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-big-right */
+    case ArrowBigRight = 'withicons-dock:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-big-up */
     case ArrowBigUp = 'withicons-dock:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-dock:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-down-up */
+    case ArrowDownUp = 'withicons-dock:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-left */
     case ArrowLeft = 'withicons-dock:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-right */
     case ArrowRight = 'withicons-dock:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-right-left */
+    case ArrowRightLeft = 'withicons-dock:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-dock:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-dock:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:avocado */
+    case Avocado = 'withicons-dock:avocado';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:award */
     case Award = 'withicons-dock:award';
 
@@ -298,14 +331,26 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-dock:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:badge-help */
+    case BadgeHelp = 'withicons-dock:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:badge-info */
     case BadgeInfo = 'withicons-dock:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:badge-minus */
+    case BadgeMinus = 'withicons-dock:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:badge-percent */
     case BadgePercent = 'withicons-dock:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:badge-plus */
+    case BadgePlus = 'withicons-dock:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:badge-x */
     case BadgeX = 'withicons-dock:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:baggage-claim */
+    case BaggageClaim = 'withicons-dock:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:baguette */
     case Baguette = 'withicons-dock:baguette';
@@ -327,6 +372,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:banknote */
     case Banknote = 'withicons-dock:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-dock:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:barcode */
     case Barcode = 'withicons-dock:barcode';
@@ -363,6 +411,12 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:bed */
     case Bed = 'withicons-dock:bed';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:bed-double */
+    case BedDouble = 'withicons-dock:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:bed-single */
+    case BedSingle = 'withicons-dock:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:bee */
     case Bee = 'withicons-dock:bee';
@@ -412,11 +466,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:black-cat */
     case BlackCat = 'withicons-dock:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:blinds */
+    case Blinds = 'withicons-dock:blinds';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:blocks */
     case Blocks = 'withicons-dock:blocks';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:bluetooth */
     case Bluetooth = 'withicons-dock:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:bluetooth-connected */
+    case BluetoothConnected = 'withicons-dock:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:bluetooth-off */
     case BluetoothOff = 'withicons-dock:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:book */
     case Book = 'withicons-dock:book';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:book-heart */
+    case BookHeart = 'withicons-dock:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:book-marked */
     case BookMarked = 'withicons-dock:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:boxes */
     case Boxes = 'withicons-dock:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:boxing-glove */
+    case BoxingGlove = 'withicons-dock:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:braces */
     case Braces = 'withicons-dock:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:briefcase-medical */
     case BriefcaseMedical = 'withicons-dock:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:bring-to-front */
+    case BringToFront = 'withicons-dock:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:broom */
     case Broom = 'withicons-dock:broom';
@@ -517,11 +586,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cable */
     case Cable = 'withicons-dock:cable';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cable-car */
+    case CableCar = 'withicons-dock:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cactus */
     case Cactus = 'withicons-dock:cactus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cake */
     case Cake = 'withicons-dock:cake';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cake-slice */
+    case CakeSlice = 'withicons-dock:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:calculator */
     case Calculator = 'withicons-dock:calculator';
@@ -535,8 +610,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:calendar-clock */
     case CalendarClock = 'withicons-dock:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:calendar-cog */
+    case CalendarCog = 'withicons-dock:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:calendar-dates */
+    case CalendarDates = 'withicons-dock:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:calendar-days */
     case CalendarDays = 'withicons-dock:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:calendar-fold */
+    case CalendarFold = 'withicons-dock:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:calendar-heart */
     case CalendarHeart = 'withicons-dock:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:camera-off */
     case CameraOff = 'withicons-dock:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:camera-plus */
+    case CameraPlus = 'withicons-dock:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:candy */
     case Candy = 'withicons-dock:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:car-front */
     case CarFront = 'withicons-dock:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:caravan */
+    case Caravan = 'withicons-dock:caravan';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:carrot */
     case Carrot = 'withicons-dock:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cash-register */
     case CashRegister = 'withicons-dock:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cassette-tape */
+    case CassetteTape = 'withicons-dock:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cast */
     case Cast = 'withicons-dock:cast';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:castle */
+    case Castle = 'withicons-dock:castle';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cat */
     case Cat = 'withicons-dock:cat';
@@ -634,6 +730,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-dock:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-bubble */
+    case ChartBubble = 'withicons-dock:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-candlestick */
     case ChartCandlestick = 'withicons-dock:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-gantt */
     case ChartGantt = 'withicons-dock:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-histogram */
+    case ChartHistogram = 'withicons-dock:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-line */
     case ChartLine = 'withicons-dock:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-pie */
     case ChartPie = 'withicons-dock:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-radar */
+    case ChartRadar = 'withicons-dock:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-scatter */
     case ChartScatter = 'withicons-dock:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-spline */
     case ChartSpline = 'withicons-dock:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-treemap */
+    case ChartTreemap = 'withicons-dock:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chart-waterfall */
+    case ChartWaterfall = 'withicons-dock:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:check */
     case Check = 'withicons-dock:check';
@@ -717,6 +828,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chevrons-up-down */
     case ChevronsUpDown = 'withicons-dock:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chili */
+    case Chili = 'withicons-dock:chili';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:chinese-knot */
     case ChineseKnot = 'withicons-dock:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:clock-check */
     case ClockCheck = 'withicons-dock:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:clock-plus */
+    case ClockPlus = 'withicons-dock:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:close */
     case Close = 'withicons-dock:close';
 
@@ -853,8 +970,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cloud-lightning */
     case CloudLightning = 'withicons-dock:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cloud-lock */
+    case CloudLock = 'withicons-dock:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cloud-moon */
     case CloudMoon = 'withicons-dock:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-dock:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cloud-off */
     case CloudOff = 'withicons-dock:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:contact */
     case Contact = 'withicons-dock:contact';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:contact-round */
+    case ContactRound = 'withicons-dock:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:contactless */
     case Contactless = 'withicons-dock:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:copy-check */
     case CopyCheck = 'withicons-dock:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:copy-plus */
+    case CopyPlus = 'withicons-dock:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:corner-down-left */
     case CornerDownLeft = 'withicons-dock:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:corner-up-right */
     case CornerUpRight = 'withicons-dock:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cow */
+    case Cow = 'withicons-dock:cow';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:cpu */
     case Cpu = 'withicons-dock:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:crown */
     case Crown = 'withicons-dock:crown';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:crutch */
+    case Crutch = 'withicons-dock:crutch';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:crystal-ball */
     case CrystalBall = 'withicons-dock:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:dollar-sign */
     case DollarSign = 'withicons-dock:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:dolphin */
+    case Dolphin = 'withicons-dock:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:donut */
     case Donut = 'withicons-dock:donut';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:door-closed */
     case DoorClosed = 'withicons-dock:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:door-lock */
+    case DoorLock = 'withicons-dock:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:door-open */
     case DoorOpen = 'withicons-dock:door-open';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:download */
     case Download = 'withicons-dock:download';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:drafting-compass */
+    case DraftingCompass = 'withicons-dock:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:drag-handle */
     case DragHandle = 'withicons-dock:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:droplet */
     case Droplet = 'withicons-dock:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:droplet-off */
+    case DropletOff = 'withicons-dock:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:droplets */
     case Droplets = 'withicons-dock:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:egg */
     case Egg = 'withicons-dock:egg';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:egg-fried */
+    case EggFried = 'withicons-dock:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:elephant */
+    case Elephant = 'withicons-dock:elephant';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:eraser */
     case Eraser = 'withicons-dock:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:fence */
     case Fence = 'withicons-dock:fence';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ferris-wheel */
+    case FerrisWheel = 'withicons-dock:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file */
     case File = 'withicons-dock:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-audio */
     case FileAudio = 'withicons-dock:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-badge */
+    case FileBadge = 'withicons-dock:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-box */
+    case FileBox = 'withicons-dock:file-box';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-chart */
     case FileChart = 'withicons-dock:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-down */
     case FileDown = 'withicons-dock:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-heart */
+    case FileHeart = 'withicons-dock:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-image */
     case FileImage = 'withicons-dock:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-json */
     case FileJson = 'withicons-dock:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-key */
+    case FileKey = 'withicons-dock:file-key';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-lock */
     case FileLock = 'withicons-dock:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-question */
     case FileQuestion = 'withicons-dock:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-scan */
+    case FileScan = 'withicons-dock:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-search */
     case FileSearch = 'withicons-dock:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-signature */
+    case FileSignature = 'withicons-dock:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-spreadsheet */
     case FileSpreadsheet = 'withicons-dock:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-symlink */
+    case FileSymlink = 'withicons-dock:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-terminal */
+    case FileTerminal = 'withicons-dock:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-text */
     case FileText = 'withicons-dock:file-text';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-up */
     case FileUp = 'withicons-dock:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-user */
+    case FileUser = 'withicons-dock:file-user';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:file-video */
     case FileVideo = 'withicons-dock:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:fingerprint */
     case Fingerprint = 'withicons-dock:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:fire-extinguisher */
+    case FireExtinguisher = 'withicons-dock:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:firecracker */
     case Firecracker = 'withicons-dock:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:fish */
     case Fish = 'withicons-dock:fish';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:fishing-rod */
+    case FishingRod = 'withicons-dock:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:flag */
     case Flag = 'withicons-dock:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:flask-conical */
     case FlaskConical = 'withicons-dock:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:flask-round */
+    case FlaskRound = 'withicons-dock:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:flip-horizontal */
     case FlipHorizontal = 'withicons-dock:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:flower */
     case Flower = 'withicons-dock:flower';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:flower-2 */
+    case Flower_2 = 'withicons-dock:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder */
     case Folder = 'withicons-dock:folder';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-archive */
+    case FolderArchive = 'withicons-dock:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-check */
     case FolderCheck = 'withicons-dock:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-closed */
+    case FolderClosed = 'withicons-dock:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-code */
+    case FolderCode = 'withicons-dock:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-cog */
+    case FolderCog = 'withicons-dock:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-down */
     case FolderDown = 'withicons-dock:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-git */
+    case FolderGit = 'withicons-dock:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-heart */
+    case FolderHeart = 'withicons-dock:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-input */
+    case FolderInput = 'withicons-dock:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-kanban */
+    case FolderKanban = 'withicons-dock:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-key */
+    case FolderKey = 'withicons-dock:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-lock */
     case FolderLock = 'withicons-dock:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-open */
     case FolderOpen = 'withicons-dock:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-output */
+    case FolderOutput = 'withicons-dock:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-pen */
+    case FolderPen = 'withicons-dock:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-plus */
     case FolderPlus = 'withicons-dock:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-search */
     case FolderSearch = 'withicons-dock:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-sync */
+    case FolderSync = 'withicons-dock:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:folder-tree */
     case FolderTree = 'withicons-dock:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:footprints */
     case Footprints = 'withicons-dock:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:forklift */
+    case Forklift = 'withicons-dock:forklift';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:forward */
     case Forward = 'withicons-dock:forward';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:french-fries */
+    case FrenchFries = 'withicons-dock:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:frown */
     case Frown = 'withicons-dock:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:git-branch-plus */
     case GitBranchPlus = 'withicons-dock:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:git-cherry-pick */
+    case GitCherryPick = 'withicons-dock:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:git-commit */
     case GitCommit = 'withicons-dock:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:grid-2x2 */
     case Grid_2x2 = 'withicons-dock:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:grid-3x3 */
+    case Grid_3x3 = 'withicons-dock:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:grip-horizontal */
     case GripHorizontal = 'withicons-dock:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:gulal */
     case Gulal = 'withicons-dock:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ham */
+    case Ham = 'withicons-dock:ham';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hammer */
     case Hammer = 'withicons-dock:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hand-coins */
     case HandCoins = 'withicons-dock:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hand-grab */
+    case HandGrab = 'withicons-dock:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hand-heart */
     case HandHeart = 'withicons-dock:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hand-helping */
+    case HandHelping = 'withicons-dock:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hand-metal */
+    case HandMetal = 'withicons-dock:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hand-sanitizer */
+    case HandSanitizer = 'withicons-dock:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:handshake */
     case Handshake = 'withicons-dock:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:heading-3 */
     case Heading_3 = 'withicons-dock:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:heading-4 */
+    case Heading_4 = 'withicons-dock:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:headphones */
     case Headphones = 'withicons-dock:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:history */
     case History = 'withicons-dock:history';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hockey */
+    case Hockey = 'withicons-dock:hockey';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:holi-splash */
     case HoliSplash = 'withicons-dock:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hospital */
     case Hospital = 'withicons-dock:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hospital-bed */
+    case HospitalBed = 'withicons-dock:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hot-cocoa */
     case HotCocoa = 'withicons-dock:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hot-dog */
+    case HotDog = 'withicons-dock:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:hotel */
     case Hotel = 'withicons-dock:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ice-cream */
     case IceCream = 'withicons-dock:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-dock:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:id-card */
     case IdCard = 'withicons-dock:id-card';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:image */
     case Image = 'withicons-dock:image';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:image-down */
+    case ImageDown = 'withicons-dock:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:image-minus */
+    case ImageMinus = 'withicons-dock:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:image-off */
     case ImageOff = 'withicons-dock:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:image-play */
+    case ImagePlay = 'withicons-dock:image-play';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:image-plus */
     case ImagePlus = 'withicons-dock:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:image-sparkles */
     case ImageSparkles = 'withicons-dock:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:image-up */
+    case ImageUp = 'withicons-dock:image-up';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:images */
     case Images = 'withicons-dock:images';
@@ -1537,6 +1822,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:info-circle */
     case InfoCircle = 'withicons-dock:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:iron */
+    case Iron = 'withicons-dock:iron';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:italic */
     case Italic = 'withicons-dock:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:kanban */
     case Kanban = 'withicons-dock:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:kayak */
+    case Kayak = 'withicons-dock:kayak';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:key */
     case Key = 'withicons-dock:key';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:key-round */
     case KeyRound = 'withicons-dock:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:key-square */
+    case KeySquare = 'withicons-dock:key-square';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:keyboard */
     case Keyboard = 'withicons-dock:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:keyboard-off */
+    case KeyboardOff = 'withicons-dock:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:kite */
     case Kite = 'withicons-dock:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:laddoo */
     case Laddoo = 'withicons-dock:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ladybug */
+    case Ladybug = 'withicons-dock:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:lamp */
     case Lamp = 'withicons-dock:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:lamp-ceiling */
+    case LampCeiling = 'withicons-dock:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:lamp-desk */
     case LampDesk = 'withicons-dock:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:lamp-floor */
+    case LampFloor = 'withicons-dock:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:landmark */
     case Landmark = 'withicons-dock:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:layout-list */
     case LayoutList = 'withicons-dock:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-dock:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:layout-template */
     case LayoutTemplate = 'withicons-dock:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:leaf */
     case Leaf = 'withicons-dock:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:leafy-green */
+    case LeafyGreen = 'withicons-dock:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:library */
     case Library = 'withicons-dock:library';
@@ -1623,6 +1935,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:lightbulb-off */
     case LightbulbOff = 'withicons-dock:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:lighthouse */
+    case Lighthouse = 'withicons-dock:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:link */
     case Link = 'withicons-dock:link';
@@ -1639,6 +1954,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-checks */
     case ListChecks = 'withicons-dock:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-collapse */
+    case ListCollapse = 'withicons-dock:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-filter */
     case ListFilter = 'withicons-dock:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-plus */
     case ListPlus = 'withicons-dock:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-start */
+    case ListStart = 'withicons-dock:list-start';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-todo */
     case ListTodo = 'withicons-dock:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-tree */
     case ListTree = 'withicons-dock:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-video */
+    case ListVideo = 'withicons-dock:list-video';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:list-x */
     case ListX = 'withicons-dock:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:loader-circle */
     case LoaderCircle = 'withicons-dock:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-dock:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:locate-fixed */
     case LocateFixed = 'withicons-dock:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:lunar-drum */
     case LunarDrum = 'withicons-dock:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:lungs */
+    case Lungs = 'withicons-dock:lungs';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:magnet */
     case Magnet = 'withicons-dock:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:map-pin-check */
     case MapPinCheck = 'withicons-dock:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:map-pin-house */
+    case MapPinHouse = 'withicons-dock:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:map-pin-off */
     case MapPinOff = 'withicons-dock:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:map-pin-plus */
     case MapPinPlus = 'withicons-dock:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:map-pinned */
+    case MapPinned = 'withicons-dock:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:marigold */
     case Marigold = 'withicons-dock:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:megaphone */
     case Megaphone = 'withicons-dock:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:megaphone-off */
+    case MegaphoneOff = 'withicons-dock:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:meh */
     case Meh = 'withicons-dock:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-circle-more */
     case MessageCircleMore = 'withicons-dock:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-circle-off */
+    case MessageCircleOff = 'withicons-dock:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-circle-plus */
     case MessageCirclePlus = 'withicons-dock:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-circle-question */
     case MessageCircleQuestion = 'withicons-dock:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-circle-reply */
+    case MessageCircleReply = 'withicons-dock:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-circle-warning */
+    case MessageCircleWarning = 'withicons-dock:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-circle-x */
+    case MessageCircleX = 'withicons-dock:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-square */
     case MessageSquare = 'withicons-dock:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-square-dot */
     case MessageSquareDot = 'withicons-dock:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-square-heart */
+    case MessageSquareHeart = 'withicons-dock:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-square-more */
+    case MessageSquareMore = 'withicons-dock:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-square-plus */
     case MessageSquarePlus = 'withicons-dock:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-square-quote */
+    case MessageSquareQuote = 'withicons-dock:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:message-square-text */
     case MessageSquareText = 'withicons-dock:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:messages */
     case Messages = 'withicons-dock:messages';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:messages-square */
+    case MessagesSquare = 'withicons-dock:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:mic-2 */
+    case Mic_2 = 'withicons-dock:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:mic-vocal */
     case MicVocal = 'withicons-dock:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:monitor */
     case Monitor = 'withicons-dock:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:monitor-check */
+    case MonitorCheck = 'withicons-dock:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:monitor-off */
     case MonitorOff = 'withicons-dock:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:monitor-play */
+    case MonitorPlay = 'withicons-dock:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:monitor-smartphone */
     case MonitorSmartphone = 'withicons-dock:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:monitor-speaker */
+    case MonitorSpeaker = 'withicons-dock:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:moon */
     case Moon = 'withicons-dock:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:move */
     case Move = 'withicons-dock:move';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:move-diagonal */
+    case MoveDiagonal = 'withicons-dock:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:mushroom */
     case Mushroom = 'withicons-dock:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:music-note */
     case MusicNote = 'withicons-dock:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:music-off */
+    case MusicOff = 'withicons-dock:music-off';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:navigation */
     case Navigation = 'withicons-dock:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:octagon-x */
     case OctagonX = 'withicons-dock:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:octopus */
+    case Octopus = 'withicons-dock:octopus';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:oven */
     case Oven = 'withicons-dock:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:package-plus */
     case PackagePlus = 'withicons-dock:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:package-search */
+    case PackageSearch = 'withicons-dock:package-search';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:package-x */
     case PackageX = 'withicons-dock:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:panel-bottom */
     case PanelBottom = 'withicons-dock:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:panel-left */
+    case PanelLeft = 'withicons-dock:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:panel-left-close */
     case PanelLeftClose = 'withicons-dock:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:paw-print */
     case PawPrint = 'withicons-dock:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:peach */
+    case Peach = 'withicons-dock:peach';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:peacock-feather */
     case PeacockFeather = 'withicons-dock:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pear */
+    case Pear = 'withicons-dock:pear';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pen-line */
     case PenLine = 'withicons-dock:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pencil */
     case Pencil = 'withicons-dock:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pencil-off */
+    case PencilOff = 'withicons-dock:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pencil-ruler */
     case PencilRuler = 'withicons-dock:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:percent */
     case Percent = 'withicons-dock:percent';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:person-cycling */
+    case PersonCycling = 'withicons-dock:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:person-dancing */
+    case PersonDancing = 'withicons-dock:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:person-running */
     case PersonRunning = 'withicons-dock:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:person-swimming */
     case PersonSwimming = 'withicons-dock:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:person-walking */
+    case PersonWalking = 'withicons-dock:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:phone */
     case Phone = 'withicons-dock:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:phone-outgoing */
     case PhoneOutgoing = 'withicons-dock:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:phone-plus */
+    case PhonePlus = 'withicons-dock:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:piano */
     case Piano = 'withicons-dock:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pin-off */
     case PinOff = 'withicons-dock:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pinata */
+    case Pinata = 'withicons-dock:pinata';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pipette */
     case Pipette = 'withicons-dock:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:plum-blossom */
     case PlumBlossom = 'withicons-dock:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:plumbob */
+    case Plumbob = 'withicons-dock:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:plus */
     case Plus = 'withicons-dock:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:popcorn */
     case Popcorn = 'withicons-dock:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:postcard */
+    case Postcard = 'withicons-dock:postcard';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:potted-plant */
     case PottedPlant = 'withicons-dock:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:presentation */
     case Presentation = 'withicons-dock:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:pretzel */
+    case Pretzel = 'withicons-dock:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:printer */
     case Printer = 'withicons-dock:printer';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:printer-check */
+    case PrinterCheck = 'withicons-dock:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:projector */
     case Projector = 'withicons-dock:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rangoli-pattern */
     case RangoliPattern = 'withicons-dock:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rat */
+    case Rat = 'withicons-dock:rat';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:receipt */
     case Receipt = 'withicons-dock:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:redo */
     case Redo = 'withicons-dock:redo';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:redo-2 */
+    case Redo_2 = 'withicons-dock:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:refresh */
     case Refresh = 'withicons-dock:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rocket */
     case Rocket = 'withicons-dock:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:roller-coaster */
+    case RollerCoaster = 'withicons-dock:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rolling-pin */
     case RollingPin = 'withicons-dock:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rose-bouquet */
     case RoseBouquet = 'withicons-dock:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rotate-3d */
+    case Rotate_3d = 'withicons-dock:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rotate-ccw */
     case RotateCcw = 'withicons-dock:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rss */
     case Rss = 'withicons-dock:rss';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:rugby */
+    case Rugby = 'withicons-dock:rugby';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ruler */
     case Ruler = 'withicons-dock:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:scan-face */
     case ScanFace = 'withicons-dock:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:scan-line */
+    case ScanLine = 'withicons-dock:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:scan-qr-code */
+    case ScanQrCode = 'withicons-dock:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:scan-search */
     case ScanSearch = 'withicons-dock:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:screen-share */
     case ScreenShare = 'withicons-dock:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:screen-share-off */
+    case ScreenShareOff = 'withicons-dock:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:screwdriver */
     case Screwdriver = 'withicons-dock:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:send-horizontal */
     case SendHorizontal = 'withicons-dock:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:send-to-back */
+    case SendToBack = 'withicons-dock:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:server */
     case Server = 'withicons-dock:server';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:server-cog */
     case ServerCog = 'withicons-dock:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:server-crash */
+    case ServerCrash = 'withicons-dock:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:server-off */
     case ServerOff = 'withicons-dock:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shield-alert */
     case ShieldAlert = 'withicons-dock:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shield-ban */
+    case ShieldBan = 'withicons-dock:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shield-check */
     case ShieldCheck = 'withicons-dock:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-dock:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shield-half */
     case ShieldHalf = 'withicons-dock:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shirt */
     case Shirt = 'withicons-dock:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shoe */
+    case Shoe = 'withicons-dock:shoe';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shopping-bag */
     case ShoppingBag = 'withicons-dock:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-dock:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shopping-cart-x */
+    case ShoppingCartX = 'withicons-dock:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shovel */
     case Shovel = 'withicons-dock:shovel';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shower-head */
     case ShowerHead = 'withicons-dock:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shrimp */
+    case Shrimp = 'withicons-dock:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:shuffle */
     case Shuffle = 'withicons-dock:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:signal */
     case Signal = 'withicons-dock:signal';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:signal-high */
+    case SignalHigh = 'withicons-dock:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:signal-zero */
+    case SignalZero = 'withicons-dock:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:signature */
     case Signature = 'withicons-dock:signature';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:signpost */
     case Signpost = 'withicons-dock:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:sim-card */
+    case SimCard = 'withicons-dock:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:siren */
     case Siren = 'withicons-dock:siren';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:skateboard */
+    case Skateboard = 'withicons-dock:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:skip-back */
     case SkipBack = 'withicons-dock:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:sliders */
     case Sliders = 'withicons-dock:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-dock:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:smartphone */
     case Smartphone = 'withicons-dock:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:smartphone-charging */
     case SmartphoneCharging = 'withicons-dock:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:smartphone-lock */
+    case SmartphoneLock = 'withicons-dock:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:smartphone-message */
     case SmartphoneMessage = 'withicons-dock:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:smile-plus */
     case SmilePlus = 'withicons-dock:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:snail */
+    case Snail = 'withicons-dock:snail';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:snake */
+    case Snake = 'withicons-dock:snake';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:snow-globe */
     case SnowGlobe = 'withicons-dock:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:snowboard */
+    case Snowboard = 'withicons-dock:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:snowflake */
     case Snowflake = 'withicons-dock:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:split */
     case Split = 'withicons-dock:split';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:spray-can */
+    case SprayCan = 'withicons-dock:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:sprout */
     case Sprout = 'withicons-dock:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:square-minus */
     case SquareMinus = 'withicons-dock:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:square-play */
+    case SquarePlay = 'withicons-dock:square-play';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:square-plus */
     case SquarePlus = 'withicons-dock:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-dock:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:square-terminal */
     case SquareTerminal = 'withicons-dock:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:square-x */
     case SquareX = 'withicons-dock:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:squirrel */
+    case Squirrel = 'withicons-dock:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:stamp */
     case Stamp = 'withicons-dock:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:sun-moon */
     case SunMoon = 'withicons-dock:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:sun-snow */
+    case SunSnow = 'withicons-dock:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:sunrise */
     case Sunrise = 'withicons-dock:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:superscript */
     case Superscript = 'withicons-dock:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:surfboard */
+    case Surfboard = 'withicons-dock:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:surprised */
     case Surprised = 'withicons-dock:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tablet */
     case Tablet = 'withicons-dock:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tablet-smartphone */
+    case TabletSmartphone = 'withicons-dock:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:taco */
+    case Taco = 'withicons-dock:taco';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tag */
     case Tag = 'withicons-dock:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:text-cursor-input */
     case TextCursorInput = 'withicons-dock:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:text-quote */
+    case TextQuote = 'withicons-dock:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:text-search */
     case TextSearch = 'withicons-dock:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ticket */
     case Ticket = 'withicons-dock:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ticket-check */
+    case TicketCheck = 'withicons-dock:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ticket-percent */
     case TicketPercent = 'withicons-dock:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tickets-plane */
+    case TicketsPlane = 'withicons-dock:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:timer */
     case Timer = 'withicons-dock:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:timer-reset */
     case TimerReset = 'withicons-dock:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:toaster */
+    case Toaster = 'withicons-dock:toaster';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:toggle */
     case Toggle = 'withicons-dock:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:toggle-right */
+    case ToggleRight = 'withicons-dock:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:toilet */
     case Toilet = 'withicons-dock:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tornado */
     case Tornado = 'withicons-dock:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tractor */
+    case Tractor = 'withicons-dock:tractor';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:traffic-cone */
     case TrafficCone = 'withicons-dock:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:train */
     case Train = 'withicons-dock:train';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tram-front */
+    case TramFront = 'withicons-dock:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:trash */
     case Trash = 'withicons-dock:trash';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:trash-2 */
     case Trash_2 = 'withicons-dock:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:trash-x */
+    case TrashX = 'withicons-dock:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tree-deciduous */
     case TreeDeciduous = 'withicons-dock:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:trending-up */
     case TrendingUp = 'withicons-dock:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:trending-up-down */
+    case TrendingUpDown = 'withicons-dock:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:triangle */
     case Triangle = 'withicons-dock:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:truck */
     case Truck = 'withicons-dock:truck';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:trumpet */
+    case Trumpet = 'withicons-dock:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:turtle */
     case Turtle = 'withicons-dock:turtle';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tv */
     case Tv = 'withicons-dock:tv';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:tv-minimal */
+    case TvMinimal = 'withicons-dock:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:type */
     case Type = 'withicons-dock:type';
@@ -2800,11 +3355,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:umbrella */
     case Umbrella = 'withicons-dock:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:umbrella-off */
+    case UmbrellaOff = 'withicons-dock:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:underline */
     case Underline = 'withicons-dock:underline';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:undo */
     case Undo = 'withicons-dock:undo';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:undo-2 */
+    case Undo_2 = 'withicons-dock:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:ungroup */
     case Ungroup = 'withicons-dock:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:user-heart */
     case UserHeart = 'withicons-dock:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:user-key */
+    case UserKey = 'withicons-dock:user-key';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:user-lock */
     case UserLock = 'withicons-dock:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:user-round */
     case UserRound = 'withicons-dock:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:user-round-check */
+    case UserRoundCheck = 'withicons-dock:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:user-round-plus */
+    case UserRoundPlus = 'withicons-dock:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:user-search */
     case UserSearch = 'withicons-dock:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:users-round */
     case UsersRound = 'withicons-dock:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:users-x */
+    case UsersX = 'withicons-dock:users-x';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:utensils */
     case Utensils = 'withicons-dock:utensils';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:utensils-crossed */
     case UtensilsCrossed = 'withicons-dock:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:vacuum */
+    case Vacuum = 'withicons-dock:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:variable */
     case Variable = 'withicons-dock:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:video-plus */
     case VideoPlus = 'withicons-dock:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:violin */
+    case Violin = 'withicons-dock:violin';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:virus */
     case Virus = 'withicons-dock:virus';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:voicemail */
     case Voicemail = 'withicons-dock:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:volcano */
+    case Volcano = 'withicons-dock:volcano';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:volleyball */
     case Volleyball = 'withicons-dock:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:vr-headset */
     case VrHeadset = 'withicons-dock:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:walkie-talkie */
+    case WalkieTalkie = 'withicons-dock:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:wallet */
     case Wallet = 'withicons-dock:wallet';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:wallet-cards */
     case WalletCards = 'withicons-dock:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:wallet-minimal */
+    case WalletMinimal = 'withicons-dock:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:wand */
     case Wand = 'withicons-dock:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:water-balloon */
     case WaterBalloon = 'withicons-dock:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:watermelon */
+    case Watermelon = 'withicons-dock:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:waves */
     case Waves = 'withicons-dock:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsDock: string
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:weight */
     case Weight = 'withicons-dock:weight';
 
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:whale */
+    case Whale = 'withicons-dock:whale';
+
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:wheat */
     case Wheat = 'withicons-dock:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:whistle */
+    case Whistle = 'withicons-dock:whistle';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:wifi */
     case Wifi = 'withicons-dock:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsDock: string
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:workflow */
     case Workflow = 'withicons-dock:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:worm */
+    case Worm = 'withicons-dock:worm';
 
     /** @see https://icones.js.org/collection/withicons-dock?icon=withicons-dock:worried */
     case Worried = 'withicons-dock:worried';
